@@ -1,0 +1,63 @@
+/* DOS-Style Menu System */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #000000;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dos-screen {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+}
+
+.menu-container {
+    background-color: #808080;
+    border: 2px solid #ffffff;
+    box-shadow: 4px 4px 0px #000000;
+}
+
+.menu-title {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 8px 16px;
+    text-align: center;
+    font-weight: bold;
+    border-bottom: 2px solid #ffffff;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 8px 0;
+}
+
+.menu-item {
+    padding: 6px 20px;
+    cursor: pointer;
+    color: #000000;
+}
+
+.menu-item.selected {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.menu-footer {
+    background-color: #808080;
+    color: #000000;
+    padding: 8px 16px;
+    text-align: center;
+    font-size: 12px;
+    border-top: 2px solid #ffffff;
+}

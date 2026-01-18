@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ menu.title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="dos-screen">
+        <div class="menu-container">
+            <div class="menu-title">{{ menu.title }}</div>
+            <ul class="menu-list" id="menuList">
+                {% for item in menu['items'] %}
+                <li class="menu-item{% if loop.first %} selected{% endif %}" data-index="{{ loop.index0 }}" data-url="{{ item.url }}">
+                    {{ item.name }}
+                </li>
+                {% endfor %}
+            </ul>
+            <div class="menu-footer">
+                Use ↑↓ to navigate, Enter to select
+                <br />
+                <br />
+                A Menu Based Web User Interface
+                <br />
+                <br />
+                Copyright (c) 2026 Ercan Ersoy (https://ercanersoy.net)
+                This project is licensed under MIT License.
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

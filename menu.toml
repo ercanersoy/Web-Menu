@@ -1,0 +1,24 @@
+# Web Menu Configuration File
+
+[menu]
+title = "Web Menu 0.1"
+
+[[menu.items]]
+name = "1"
+url = "#"
+
+[[menu.items]]
+name = "2"
+url = "#"
+
+[[menu.items]]
+name = "3"
+url = "#"
+
+[[menu.items]]
+name = "4"
+url = "#"
+
+[[menu.items]]
+name = "5"
+url = "#"
